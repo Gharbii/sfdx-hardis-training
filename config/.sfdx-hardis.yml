@@ -259,7 +259,7 @@ devHubInstanceUrl: https://login.salesforce.com
 devHubUsername: ""
 enableDevOrgsRegistry: true
 enableDeltaDeploymentBetweenMajorBranches: false
-enablePromotionBranches: false
+enablePromotionBranches: true
 enableMajorBranchDeploymentCheck: false
 majorBranchDeploymentCheckValidityHours: 24
 detectManualCherryPicks: false
@@ -283,3 +283,6 @@ releaseVersioningTagFormat: v{MAJ}.{MIN}.{PATCH}-rc.{RC}
 releaseVersioningTicketVersions: none
 skipDeploymentWithoutMetadataChanges: true
 monitoringRepository: https://github.com/Gharbii/sfdx-hardis-training-monitoring
+allowedPromotionSteps:
+  - source: uat
+    target: preprod
